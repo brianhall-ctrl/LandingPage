@@ -1,0 +1,106 @@
+* {
+    font-family: 'Black Ops One', cursive;
+}
+.navbar ul {
+  list-style-type: none;
+  background-color: #333;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+.navbar li {
+  display: block;
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+.navbar li a {
+  color: white;
+  text-decoration: none;
+  filter: brightness(120%);
+}
+a {
+  padding: 14px 20px;
+}
+.navbar li a:hover {
+  background-color: #555;
+}
+img {
+    width: 50%;
+    height: auto;
+    margin: 0px;
+}
+.Mario {
+    position: fixed;
+    width: 100px;
+    height: auto;
+    top: 20%;
+    left: 90%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+.MarioTwo {
+    position: fixed;
+    width: 100px;
+    height: auto;
+    top: 85%;
+    left: 90%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+.TopPipe {
+    width: 300px;
+    position: absolute;
+    top: 30.3%;
+    left: 71.8%;
+    z-index: 0;
+}
+.MiddlePipeOne {
+    width: 300px;
+    position: absolute;
+    top: 50.3%;
+    left: 71.8%;
+    z-index: 0;
+}
+.MiddlePipeTwo {
+    width: 300px;
+    position: absolute;
+    top: 70.3%;
+    left: 71.8%;
+    z-index: 0;
+}
+.MiddlePipeThree {
+    width: 300px;
+    position: absolute;
+    top: 110.3%;
+    left: 71.8%;
+    z-index: 0;
+}
+.MiddlePipeFour {
+    width: 300px;
+    position: absolute;
+    top: 95.3%;
+    left: 71.8%;
+    z-index: 0;
+}
+.BottomPipe {
+    width: 300px;
+    position: absolute;
+    top: 129%;
+    left: 71.8%;
+    z-index: 0;
+}
+.whitebox {
+    width: 300px;
+    height: 200px;
+    background-color: white;
+    position: absolute;
+    top: 150.3%;
+    left: 71.8%;
+    z-index: -2;
+}
+.MarioImage {
+    width: 700px;
+    height: auto;
+    padding: 20px;
+}
